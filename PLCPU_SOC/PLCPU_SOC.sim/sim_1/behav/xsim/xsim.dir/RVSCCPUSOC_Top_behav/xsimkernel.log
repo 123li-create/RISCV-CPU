@@ -1,0 +1,4 @@
+Running: xsim.dir/RVSCCPUSOC_Top_behav/xsimk.exe -simmode gui -wdb RVSCCPUSOC_Top_behav.wdb -simrunnum 0 -socket 57461
+Design successfully loaded
+Design Loading Memory Usage: 9664 KB (Peak: 9664 KB)
+Design Loading CPU Usage: 15 ms

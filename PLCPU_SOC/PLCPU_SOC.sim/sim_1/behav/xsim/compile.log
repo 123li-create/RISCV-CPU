@@ -1,0 +1,35 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/PLCPU_FPGA_SRC/PLCPU_SOC/PLCPU_SOC.srcs/sources_1/ip/imem/sim/imem.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module imem
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/PLCPU_FPGA_SRC/PLCPU_SOC/PLCPU_SOC.srcs/sources_1/imports/source/EXT.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module EXT
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/PLCPU_FPGA_SRC/PLCPU_SOC/PLCPU_SOC.srcs/sources_1/imports/source/MIO_BUS.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module MIO_BUS
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/PLCPU_FPGA_SRC/PLCPU_SOC/PLCPU_SOC.srcs/sources_1/imports/source/Multi_CH32.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Multi_CH32
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/PLCPU_FPGA_SRC/PLCPU_SOC/PLCPU_SOC.srcs/sources_1/imports/source/NPC.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module NPC
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/PLCPU_FPGA_SRC/PLCPU_SOC/PLCPU_SOC.srcs/sources_1/imports/source/PC.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module PC
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/PLCPU_FPGA_SRC/PLCPU_SOC/PLCPU_SOC.srcs/sources_1/imports/source/PLCPU.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module PLCPU
+INFO: [VRFC 10-2458] undeclared symbol EX_DMType, assumed default net type wire [D:/PLCPU_FPGA_SRC/PLCPU_SOC/PLCPU_SOC.srcs/sources_1/imports/source/PLCPU.v:236]
+INFO: [VRFC 10-2458] undeclared symbol MEM_DMType, assumed default net type wire [D:/PLCPU_FPGA_SRC/PLCPU_SOC/PLCPU_SOC.srcs/sources_1/imports/source/PLCPU.v:274]
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/PLCPU_FPGA_SRC/PLCPU_SOC/PLCPU_SOC.srcs/sources_1/imports/source/RF.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module RF
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/PLCPU_FPGA_SRC/PLCPU_SOC/PLCPU_SOC.srcs/sources_1/imports/source/alu.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module alu
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/PLCPU_FPGA_SRC/PLCPU_SOC/PLCPU_SOC.srcs/sources_1/imports/source/clk_div.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module clk_div
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/PLCPU_FPGA_SRC/PLCPU_SOC/PLCPU_SOC.srcs/sources_1/imports/source/ctrl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ctrl
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/PLCPU_FPGA_SRC/PLCPU_SOC/PLCPU_SOC.srcs/sources_1/imports/source/dm.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dm
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/PLCPU_FPGA_SRC/PLCPU_SOC/PLCPU_SOC.srcs/sources_1/imports/source/hazard_hand.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Hazard_Detect
+INFO: [VRFC 10-311] analyzing module Forwarding
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/PLCPU_FPGA_SRC/PLCPU_SOC/PLCPU_SOC.srcs/sources_1/imports/source/pl_reg.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pl_reg
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/PLCPU_FPGA_SRC/PLCPU_SOC/PLCPU_SOC.srcs/sources_1/imports/source/seg7x16.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module seg7x16
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/PLCPU_FPGA_SRC/PLCPU_SOC/PLCPU_SOC.srcs/sources_1/imports/source/RVSCCPU_Top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module RVSCCPUSOC_Top
